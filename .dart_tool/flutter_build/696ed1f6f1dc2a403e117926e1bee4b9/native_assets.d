@@ -1,0 +1,1 @@
+ /Users/paramveersingh/Desktop/Jain\ Sir\ PROJECTS/product_manag/.dart_tool/flutter_build/696ed1f6f1dc2a403e117926e1bee4b9/native_assets.yaml: 

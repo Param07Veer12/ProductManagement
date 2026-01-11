@@ -1,0 +1,18 @@
+<lint-module
+    format="1"
+    dir="/Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/android/app"
+    name=":app"
+    type="APP"
+    maven="android:app:unspecified"
+    agpVersion="8.7.0"
+    buildFolder="/Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/app"
+    bootClassPath="/Users/paramveersingh/Library/Android/sdk/platforms/android-34/android.jar:/Users/paramveersingh/Library/Android/sdk/build-tools/34.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="1.8"
+    compileTarget="android-34">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

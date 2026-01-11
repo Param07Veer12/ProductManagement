@@ -1,0 +1,36 @@
+com.dkyc.connect.app-jetified-savedstate-1.2.1-0 /Users/paramveersingh/.gradle/caches/8.9/transforms/0a48fd4b14120391756803d7d6f365c9/transformed/jetified-savedstate-1.2.1/res
+com.dkyc.connect.app-jetified-annotation-experimental-1.4.0-1 /Users/paramveersingh/.gradle/caches/8.9/transforms/0bd176b0cf4de832be1ebcbe706763e2/transformed/jetified-annotation-experimental-1.4.0/res
+com.dkyc.connect.app-jetified-tracing-1.2.0-2 /Users/paramveersingh/.gradle/caches/8.9/transforms/171d928b3e90d697c5cc57b2d60885cc/transformed/jetified-tracing-1.2.0/res
+com.dkyc.connect.app-core-1.13.1-3 /Users/paramveersingh/.gradle/caches/8.9/transforms/1d8ecf3887002c9afd4ecbc45b95b828/transformed/core-1.13.1/res
+com.dkyc.connect.app-jetified-datastore-preferences-1.0.0-4 /Users/paramveersingh/.gradle/caches/8.9/transforms/1e6e2d65b3cb68a1f2f66ca2203b7a32/transformed/jetified-datastore-preferences-1.0.0/res
+com.dkyc.connect.app-jetified-startup-runtime-1.1.1-5 /Users/paramveersingh/.gradle/caches/8.9/transforms/4136e45537282524a2b407b9c2027c25/transformed/jetified-startup-runtime-1.1.1/res
+com.dkyc.connect.app-jetified-window-java-1.2.0-6 /Users/paramveersingh/.gradle/caches/8.9/transforms/5244780d6c5b111fbb652ed829b48afc/transformed/jetified-window-java-1.2.0/res
+com.dkyc.connect.app-lifecycle-livedata-core-2.7.0-7 /Users/paramveersingh/.gradle/caches/8.9/transforms/64fa45e762b3f8015111ea5a50593c7d/transformed/lifecycle-livedata-core-2.7.0/res
+com.dkyc.connect.app-jetified-activity-1.9.2-8 /Users/paramveersingh/.gradle/caches/8.9/transforms/691c898193b88df2fb1a9217ae6b728d/transformed/jetified-activity-1.9.2/res
+com.dkyc.connect.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-9 /Users/paramveersingh/.gradle/caches/8.9/transforms/80ed67b866a944da795492d7f681a2ee/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/res
+com.dkyc.connect.app-jetified-lifecycle-process-2.7.0-10 /Users/paramveersingh/.gradle/caches/8.9/transforms/87a331ae3e6948c023182b5ac00d30f7/transformed/jetified-lifecycle-process-2.7.0/res
+com.dkyc.connect.app-lifecycle-runtime-2.7.0-11 /Users/paramveersingh/.gradle/caches/8.9/transforms/8fa6a9d4d093f1ffba2abc0441b7ff32/transformed/lifecycle-runtime-2.7.0/res
+com.dkyc.connect.app-jetified-core-1.0.0-12 /Users/paramveersingh/.gradle/caches/8.9/transforms/95774b12baa7dcb3bafa6d04afafbb75/transformed/jetified-core-1.0.0/res
+com.dkyc.connect.app-core-runtime-2.2.0-13 /Users/paramveersingh/.gradle/caches/8.9/transforms/9caa223575ac136c79af8dc322db4f94/transformed/core-runtime-2.2.0/res
+com.dkyc.connect.app-fragment-1.7.1-14 /Users/paramveersingh/.gradle/caches/8.9/transforms/a8ff1d3e5ffa9b9b220d0e0c10399ee8/transformed/fragment-1.7.1/res
+com.dkyc.connect.app-jetified-profileinstaller-1.3.1-15 /Users/paramveersingh/.gradle/caches/8.9/transforms/b2bc7ed878dde51ddc5f68b93c223586/transformed/jetified-profileinstaller-1.3.1/res
+com.dkyc.connect.app-jetified-core-ktx-1.13.1-16 /Users/paramveersingh/.gradle/caches/8.9/transforms/b5813796b91988d670b2c63a182de6d6/transformed/jetified-core-ktx-1.13.1/res
+com.dkyc.connect.app-lifecycle-viewmodel-2.7.0-17 /Users/paramveersingh/.gradle/caches/8.9/transforms/bce90acb27aefa6b2655c6b73ea11496/transformed/lifecycle-viewmodel-2.7.0/res
+com.dkyc.connect.app-lifecycle-livedata-2.7.0-18 /Users/paramveersingh/.gradle/caches/8.9/transforms/bf7a9d5f30617887e66bf236c79f02f2/transformed/lifecycle-livedata-2.7.0/res
+com.dkyc.connect.app-jetified-lifecycle-livedata-core-ktx-2.7.0-19 /Users/paramveersingh/.gradle/caches/8.9/transforms/c3039a1e00410b154367834307c0fe39/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/res
+com.dkyc.connect.app-jetified-window-1.2.0-20 /Users/paramveersingh/.gradle/caches/8.9/transforms/e41fd66d65de82a01b88858c73d9089d/transformed/jetified-window-1.2.0/res
+com.dkyc.connect.app-jetified-datastore-1.0.0-21 /Users/paramveersingh/.gradle/caches/8.9/transforms/f3aacee0553e78f01ed653506761fcda/transformed/jetified-datastore-1.0.0/res
+com.dkyc.connect.app-main-22 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/android/app/src/main/res
+com.dkyc.connect.app-release-23 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/android/app/src/release/res
+com.dkyc.connect.app-pngs-24 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/app/generated/res/pngs/release
+com.dkyc.connect.app-resValues-25 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/app/generated/res/resValues/release
+com.dkyc.connect.app-mergeReleaseResources-26 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/app/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.dkyc.connect.app-mergeReleaseResources-27 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/app/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.dkyc.connect.app-merged-not-compiled-resources-28 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/app/intermediates/merged-not-compiled-resources/release
+com.dkyc.connect.app-release-29 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/app/intermediates/merged_res/release/mergeReleaseResources
+com.dkyc.connect.app-release-30 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/flutter_plugin_android_lifecycle/intermediates/packaged_res/release/packageReleaseResources
+com.dkyc.connect.app-release-31 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/fluttertoast/intermediates/packaged_res/release/packageReleaseResources
+com.dkyc.connect.app-release-32 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/image_picker_android/intermediates/packaged_res/release/packageReleaseResources
+com.dkyc.connect.app-release-33 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/path_provider_android/intermediates/packaged_res/release/packageReleaseResources
+com.dkyc.connect.app-release-34 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/permission_handler_android/intermediates/packaged_res/release/packageReleaseResources
+com.dkyc.connect.app-release-35 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/shared_preferences_android/intermediates/packaged_res/release/packageReleaseResources

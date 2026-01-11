@@ -1,0 +1,36 @@
+com.dkyc.connect.app-jetified-window-1.2.0-0 /Users/paramveersingh/.gradle/caches/8.9/transforms/004f6fd2a8c46424fb0ef8e2b7961c32/transformed/jetified-window-1.2.0/res
+com.dkyc.connect.app-jetified-lifecycle-process-2.7.0-1 /Users/paramveersingh/.gradle/caches/8.9/transforms/177f2ce7de31a1c61b9bae5add52fffd/transformed/jetified-lifecycle-process-2.7.0/res
+com.dkyc.connect.app-jetified-window-java-1.2.0-2 /Users/paramveersingh/.gradle/caches/8.9/transforms/19f146c41b586549d9b709ea8b754597/transformed/jetified-window-java-1.2.0/res
+com.dkyc.connect.app-jetified-annotation-experimental-1.4.0-3 /Users/paramveersingh/.gradle/caches/8.9/transforms/28ac68a56cbccf934759cb0a583e35e3/transformed/jetified-annotation-experimental-1.4.0/res
+com.dkyc.connect.app-jetified-core-1.0.0-4 /Users/paramveersingh/.gradle/caches/8.9/transforms/2c5ab645319eb9f811a2f08773a4df25/transformed/jetified-core-1.0.0/res
+com.dkyc.connect.app-core-runtime-2.2.0-5 /Users/paramveersingh/.gradle/caches/8.9/transforms/3c4bfb1d2b4bafcb62c6636c3e10fc1a/transformed/core-runtime-2.2.0/res
+com.dkyc.connect.app-jetified-core-ktx-1.13.1-6 /Users/paramveersingh/.gradle/caches/8.9/transforms/3ee1c395ad551af0eeaac4dfb507ded2/transformed/jetified-core-ktx-1.13.1/res
+com.dkyc.connect.app-fragment-1.7.1-7 /Users/paramveersingh/.gradle/caches/8.9/transforms/4d98aed33520630186824f9efacd7880/transformed/fragment-1.7.1/res
+com.dkyc.connect.app-lifecycle-runtime-2.7.0-8 /Users/paramveersingh/.gradle/caches/8.9/transforms/4fd5b56a5de714b66659588e7321f537/transformed/lifecycle-runtime-2.7.0/res
+com.dkyc.connect.app-jetified-activity-1.9.2-9 /Users/paramveersingh/.gradle/caches/8.9/transforms/5d1d07fd333b1da6a465392a9126bdeb/transformed/jetified-activity-1.9.2/res
+com.dkyc.connect.app-jetified-tracing-1.2.0-10 /Users/paramveersingh/.gradle/caches/8.9/transforms/713082f6b19383a24cef3ee9fdbf7ad5/transformed/jetified-tracing-1.2.0/res
+com.dkyc.connect.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-11 /Users/paramveersingh/.gradle/caches/8.9/transforms/7c45d9409631e5af0df5552e36f7660d/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/res
+com.dkyc.connect.app-lifecycle-livedata-2.7.0-12 /Users/paramveersingh/.gradle/caches/8.9/transforms/814929737db9d2211db4386e315c1112/transformed/lifecycle-livedata-2.7.0/res
+com.dkyc.connect.app-lifecycle-livedata-core-2.7.0-13 /Users/paramveersingh/.gradle/caches/8.9/transforms/852c24484bb22f5bf8a7dffde0707c0f/transformed/lifecycle-livedata-core-2.7.0/res
+com.dkyc.connect.app-jetified-profileinstaller-1.3.1-14 /Users/paramveersingh/.gradle/caches/8.9/transforms/96833d424f357d492f710ed7a4c23fc8/transformed/jetified-profileinstaller-1.3.1/res
+com.dkyc.connect.app-jetified-lifecycle-livedata-core-ktx-2.7.0-15 /Users/paramveersingh/.gradle/caches/8.9/transforms/a540a655c87df397af732a3ccedbf978/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/res
+com.dkyc.connect.app-jetified-savedstate-1.2.1-16 /Users/paramveersingh/.gradle/caches/8.9/transforms/a7f4957f3c7ba77210f3e23795e4172f/transformed/jetified-savedstate-1.2.1/res
+com.dkyc.connect.app-core-1.13.1-17 /Users/paramveersingh/.gradle/caches/8.9/transforms/afdc63fa521bb1d1b0691d56a748b021/transformed/core-1.13.1/res
+com.dkyc.connect.app-jetified-startup-runtime-1.1.1-18 /Users/paramveersingh/.gradle/caches/8.9/transforms/e2f1c5dae9006c5f45b68164fa426364/transformed/jetified-startup-runtime-1.1.1/res
+com.dkyc.connect.app-jetified-datastore-preferences-1.0.0-19 /Users/paramveersingh/.gradle/caches/8.9/transforms/e4f89fff70daa92bebda5d577e971582/transformed/jetified-datastore-preferences-1.0.0/res
+com.dkyc.connect.app-lifecycle-viewmodel-2.7.0-20 /Users/paramveersingh/.gradle/caches/8.9/transforms/e635e608d7a82086f54bc9e1d9095620/transformed/lifecycle-viewmodel-2.7.0/res
+com.dkyc.connect.app-jetified-datastore-1.0.0-21 /Users/paramveersingh/.gradle/caches/8.9/transforms/f8a0f254b50ea4e22038dec7640bd74c/transformed/jetified-datastore-1.0.0/res
+com.dkyc.connect.app-debug-22 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/android/app/src/debug/res
+com.dkyc.connect.app-main-23 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/android/app/src/main/res
+com.dkyc.connect.app-pngs-24 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/app/generated/res/pngs/debug
+com.dkyc.connect.app-resValues-25 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/app/generated/res/resValues/debug
+com.dkyc.connect.app-rs-26 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/app/generated/res/rs/debug
+com.dkyc.connect.app-mergeDebugResources-27 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/app/intermediates/incremental/debug/mergeDebugResources/merged.dir
+com.dkyc.connect.app-mergeDebugResources-28 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/app/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+com.dkyc.connect.app-merged_res-29 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/app/intermediates/merged_res/debug
+com.dkyc.connect.app-packaged_res-30 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/flutter_plugin_android_lifecycle/intermediates/packaged_res/debug
+com.dkyc.connect.app-packaged_res-31 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/fluttertoast/intermediates/packaged_res/debug
+com.dkyc.connect.app-packaged_res-32 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/image_picker_android/intermediates/packaged_res/debug
+com.dkyc.connect.app-packaged_res-33 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/path_provider_android/intermediates/packaged_res/debug
+com.dkyc.connect.app-packaged_res-34 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/permission_handler_android/intermediates/packaged_res/debug
+com.dkyc.connect.app-packaged_res-35 /Users/paramveersingh/Desktop/Jain Sir PROJECTS/product_management/build/shared_preferences_android/intermediates/packaged_res/debug
